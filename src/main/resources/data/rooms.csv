@@ -1,0 +1,6 @@
+id,code,name,nightlyRate,capacity,type
+1,RM-001,Phòng Đôi Hướng Vườn,450000,2,Standard
+2,RM-002,Phòng Gia Đình Ban Công,850000,4,Deluxe
+3,RM-003,Villa Hồ Bơi Mini,2500000,6,Villa
+4,RM-004,Studio Gác Mái,600000,2,Studio
+5,RM-005,Bungalow Đồi Thông,1200000,0,Bungalow
